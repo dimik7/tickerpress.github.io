@@ -332,7 +332,7 @@ function renderZigzagAnalysis(narrativeText) {
     const imgCol = document.createElement('div');
     imgCol.className = 'editorial-image';
     const img = document.createElement('img');
-    img.src = `image/${i}.jpg`;  // point 2 -> 1.jpg, point 3 -> 2.jpg
+    img.src = `${i}.jpg`;  // point 2 -> 1.jpg, point 3 -> 2.jpg
     img.alt = `Illustration ${i}`;
     imgCol.appendChild(img);
 
