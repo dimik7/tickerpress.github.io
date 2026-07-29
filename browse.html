@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Browse Stocks — Tickerpress</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600;1,700&family=Inter:wght@400;500;700;800&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body class="browse-body">
+
+<header id="masthead">
+  <div class="masthead-title-row">
+    <h1 class="masthead-title">TICKERPRESS</h1>
+    <span class="masthead-date" id="masthead-date"></span>
+  </div>
+
+  <nav class="masthead-nav">
+    <div class="masthead-nav-links">
+      <a href="index.html">HOME</a>
+      <a href="browse.html">BROWSE STOCKS</a>
+  </div>
+    <div class="masthead-search">
+      <input type="text" id="masthead-search-input" placeholder="Search ticker...">
+      <span id="masthead-search-error" class="masthead-search-error"></span>
+    </div>
+  </nav>
+</header>
+
+  <main class="browse-main">
+    <div class="browse-layout">
+
+    <aside class="browse-filters">
+    <div class="filter-group">
+      <h3 class="filter-heading">VERDICT</h3>
+      <div class="filter-checkboxes" id="verdict-filters">
+        <label class="filter-checkbox">
+          <input type="checkbox" class="filter-verdict" value="Healthy">
+          <span>Healthy</span>
+        </label>
+        <label class="filter-checkbox">
+          <input type="checkbox" class="filter-verdict" value="Mixed">
+          <span>Mixed</span>
+        </label>
+        <label class="filter-checkbox">
+          <input type="checkbox" class="filter-verdict" value="Risky">
+          <span>Risky</span>
+        </label>
+      </div>
+    </div>
+
+    <div class="filter-group">
+        <h3 class="filter-heading">INDUSTRY</h3>
+        <div class="filter-checkboxes" id="industry-filters"></div>
+    </div>
+
+    <button id="clear-filters" class="clear-filters-btn">Clear all filters</button>
+    </aside>
+      <section class="browse-content">
+        <h1 class="browse-title">Browse Stocks</h1>
+        <div id="browse-grid" class="browse-grid">Loading...</div>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="browse.js"></script>
+  <script src="nav-search.js"></script>
+  <footer id="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="footer-logo">TICKERPRESS</span>
+      <p class="footer-tagline">Financial statements, explained in plain English.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Contact</h4>
+      <a href="mailto:thaiduymyvo@gmail.com">thaiduymyvo@gmail.com</a>
+      <a href="https://www.linkedin.com/in/lily-thai-duy-my-vo-20632334b/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p class="footer-disclaimer">
+      Tickerpress is a personal portfolio project. Analysis is AI-generated from
+      publicly available financial data and is for educational purposes only. Please do not
+      take this as a financial advice. Data sourced from vnstock.
+    </p>
+    <p class="footer-credit">Built by Lily Vo · 2026</p>
+  </div>
+</footer>
+</body>
+</html>

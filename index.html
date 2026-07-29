@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tickerpress</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600;1,700&family=Inter:wght@400;500;800&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body class="home-body">
+  <header id="masthead">
+    <div class="masthead-title-row">
+      <h1 class="masthead-title">TICKERPRESS</h1>
+      <span class="masthead-date" id="masthead-date"></span>
+    </div>
+
+    <nav class="masthead-nav">
+      <div class="masthead-nav-links">
+        <a href="index.html">HOME</a>
+        <a href="browse.html">BROWSE STOCKS</a>
+    </div>
+      <div class="masthead-search">
+        <input type="text" id="masthead-search-input" placeholder="Search ticker...">
+        <span id="masthead-search-error" class="masthead-search-error"></span>
+      </div>
+    </nav>
+  </header>
+
+  <main class="home-hero">
+    <div class="col-left">
+      <section class="general-info">
+        <h1 class="home-headline">"Viet financial press <span class="home-emph">for first-time investors"</span></h1>
+        <p class="home-sub">Ever wanted to read the financial reports behind a stock but don't have a finance background? Worry not as we've got you covered. Tickerpress reads a company's income statement, balance sheet, and cash flow, then explains what the numbers actually mean for you, in plain English. Think of it as a newspaper you can browse to learn a little more about finance every day. Every term gets translated, every number gets a "so what," and the whole picture gets connected into one clear story. We want to make financial knowledge accessible to everyone so you can invest with confidence, not confusion.</p>
+      </section>
+      <section class="how-it-works">
+        <h2 class="how-title">How it works</h2>
+        <div class="how-steps">
+          <div class="how-step">
+            <span class="how-num">01</span>
+            <h3 class="how-step-title">Search a ticker</h3>
+            <p class="how-step-text">Type in any Vietnamese stock code VCB, FPT, VNM and pull up its latest financial reports in seconds. Got no tickers to start with? Worry not, just click our Browse Stock session, where tickers are filtered based on Verdict and Industry </p>
+          </div>
+          <div class="how-step">
+            <span class="how-num">02</span>
+            <h3 class="how-step-title">We break it down</h3>
+            <p class="how-step-text">The "Big 3" financial documents: Income statement, balance sheet, cash flow translated line by line into plain English, with every term explained as you read.</p>
+          </div>
+          <div class="how-step">
+            <span class="how-num">03</span>
+            <h3 class="how-step-title">Get the verdict</h3>
+            <p class="how-step-text">One clear takeaway:  Healthy, Mixed, or Risky plus the full reasoning behind it, so you understand <em>why</em>, not just <em>what</em>.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="col-right">
+      <section class="popular-section">
+        <p class="popular-intro">Search your own tickers, or view our most popular ones today:</p>
+        <div class="popular-tickers" id="popular-tickers">
+          <!-- filled by JS -->
+        </div>
+      </section>
+      <section class="glossary-section">
+        <p class="glossary-intro">Terms of the day</p>
+        <div id="terms-of-day"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="home.js"></script>
+  <script src="nav-search.js"></script>
+  
+</body>
+</html>
