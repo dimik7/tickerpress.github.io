@@ -1129,6 +1129,11 @@ line-height: 1.4;
   }
 
   /* statistics: tables scroll sideways inside their box instead of the whole page */
+  #statistics {
+    box-sizing: border-box;
+    padding-left: 0;
+    padding-right: 0;
+  }
   .statistics-inner {
     padding: 2rem 16px;
   }
