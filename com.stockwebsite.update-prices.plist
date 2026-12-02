@@ -7,7 +7,7 @@
   <key>ProgramArguments</key>
   <array>
     <string>/bin/bash</string>
-    <string>/Users/lilyvo/Downloads/stock_website/update_prices.sh</string>
+    <string>/Users/lilyvo/Projects/stock_website/update_prices.sh</string>
   </array>
   <!-- every day at 17:00, after the Vietnamese market closes at 15:00.
        If the Mac is asleep then, it runs when it wakes up. -->

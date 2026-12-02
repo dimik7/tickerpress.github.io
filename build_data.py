@@ -13,12 +13,14 @@
 import argparse
 import json
 import os
+import time
 from datetime import datetime
 
 import database as db
 import pipeline
 
 KINDS = ["info", "prices", "news", "statistics", "analysis"]
+VNSTOCK_PAUSE_SECONDS = 4
 DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data')
 
 
@@ -123,12 +125,21 @@ def main():
         failed = []
         for i, ticker in enumerate(tickers, 1):
             print(f"[{i}/{len(tickers)}] {ticker}")
-            try:
-                update_ticker(ticker, refresh)
-            except Exception as e:
-                # keep whatever was stored before and move on
-                print(f"   FAILED: {e}")
-                failed.append(ticker)
+            for attempt in (1, 2):
+                try:
+                    update_ticker(ticker, refresh)
+                    break
+                # vnstock exits the process (SystemExit) when its 60 requests/minute limit is hit
+                except (Exception, SystemExit) as e:
+                    if attempt == 1:
+                        print(f"   failed ({str(e).strip()[:80] or 'rate limit'}), waiting 60s to retry")
+                        time.sleep(60)
+                    else:
+                        # keep whatever was stored before and move on
+                        print(f"   FAILED: {str(e).strip()[:200]}")
+                        failed.append(ticker)
+            # stay well under vnstock's free limit of 60 requests per minute
+            time.sleep(VNSTOCK_PAUSE_SECONDS)
         if failed:
             print(f"\nFailed (rerun later to fill in): {', '.join(failed)}")
 
