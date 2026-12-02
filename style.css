@@ -1035,3 +1035,135 @@ line-height: 1.4;
   accent-color: #320900;
   cursor: pointer;
 }
+
+/* ---------- phones ---------- */
+@media (max-width: 768px) {
+  body {
+    padding: 24px 16px 0;
+  }
+
+  /* masthead: title, date under it, nav links and search stacked */
+  .masthead-title-row {
+    flex-direction: column;
+    align-items: center;
+  }
+  .masthead-date {
+    position: static;
+    font-size: 0.8rem;
+    margin-top: 0.25rem;
+  }
+  .masthead-nav {
+    flex-direction: column;
+    gap: 0.6rem;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .masthead-nav-links {
+    gap: 2rem;
+  }
+  .masthead-search input {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* home page: one column */
+  .home-hero,
+  .page-columns {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 1.5rem 0;
+  }
+  .col-left {
+    border-right: none;
+    padding-right: 0;
+  }
+  .general-info {
+    padding-right: 0;
+  }
+  .how-steps {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .popular-intro {
+    max-width: none;
+  }
+
+  /* browse page: filters above the cards */
+  .browse-layout {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .browse-filters {
+    position: static;
+  }
+  .browse-content {
+    border-left: none;
+    padding-left: 0;
+  }
+  .browse-main {
+    margin-top: 1.5rem;
+  }
+  .browse-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+  }
+
+  /* company page: heading, chart and summary stacked */
+  .hero-top {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2rem;
+  }
+  .hero-ticker {
+    font-size: 3rem;
+  }
+  .hero-title {
+    font-size: 1.4rem;
+    line-height: 1.3;
+  }
+  .hero-chart-wrap {
+    height: 240px;
+  }
+  .hero-summary-block {
+    max-width: none;
+  }
+
+  /* statistics: tables scroll sideways inside their box instead of the whole page */
+  .statistics-inner {
+    padding: 2rem 16px;
+  }
+  .slide-nav {
+    flex-wrap: wrap;
+  }
+  .slide-arrow {
+    display: none;
+  }
+  .slide-content {
+    overflow-x: auto;
+  }
+
+  /* analysis: images stay inside the screen and above their text */
+  .editorial-block {
+    margin-bottom: 3rem;
+  }
+  .image-right .editorial-image,
+  .image-left .editorial-image {
+    margin: 0;
+    order: -1;
+  }
+  .image-right .editorial-image img,
+  .image-left .editorial-image img {
+    height: 260px;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .editorial-text {
+    padding: 0;
+  }
+
+  .footer-inner {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 0 16px;
+  }
+}
