@@ -1,0 +1,10 @@
+venv/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+
+# local data and backups, not needed for the website
+*.db
+old/
+logs/
